@@ -4,7 +4,7 @@ body{
     align-items: center;
     justify-content: center;
     height: 100vh;
-    animation: mejikuhibiniu 0.1s infinite ease;
+    animation: mejikuhibiniu 10s infinite ease;
     font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 header{
@@ -12,7 +12,7 @@ header{
     flex-direction: column;
     align-items: center;
     padding-bottom: 20px;
-    animation: mejikuhibiniu 0.5s infinite ease, chaosSwirl 0.1s linear infinite;
+    animation: mejikuhibiniu 10s infinite ease, chaosSwirl 4s linear infinite;
     animation-delay: 1s;
     z-index: 0;
 }
@@ -50,7 +50,7 @@ input{
   border: 2px solid #ddd;
   border-radius: 8px;
   box-sizing: border-box;
-  transition: border-color 0.3s;
+  transition: border-color 4s;
 }
 
 input:focus{
@@ -74,7 +74,7 @@ button{
 button:hover{
   background-color: #0056b3;
   transform: scale(1.05);
-  animation: chaosSwirl 0.5s linear infinite;
+  animation: chaosSwirl 5s linear infinite;
 }
 
 @keyframes chaosSwirl {
